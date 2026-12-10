@@ -1,10 +1,35 @@
 # 🌌 Mimir: Complete Technical Architecture, Internal Systems & Deep Details
 
-> **"From neural tensor mathematics to autonomous multi-agent reasoning — engineered solo from scratch."**  
-> **Creator & Lead Architect:** Shafayat  
-> **System Name:** Mimir AI Neural Intelligence  
-> **Current Version:** v0.3.5 Production Scale  
-> **Hardware Target:** Google Cloud TPU v5e-8 (128 GB HBM) + Local Accelerated Execution  
+# 🧠 Mimir
+
+<p align="center">
+  <b>A full-stack AI system built from scratch.</b><br/>
+  Custom transformer · autonomous agent · RAG memory · multimodal perception · FastAPI + Next.js
+</p>
+
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/python-3.10%2B-blue">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-2.1%2B-ee4c2c?logo=pytorch&logoColor=white">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-0.110%2B-009688?logo=fastapi&logoColor=white">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-14-black?logo=next.js&logoColor=white">
+  <img alt="License" src="https://img.shields.io/badge/license-MIT-green">
+</p>
+
+> *"Mimir, the wisest of the Norse gods, keeper of knowledge and counsel."*
+
+**Mimir** is an end-to-end AI platform implemented from first principles: a decoder-only transformer written in raw PyTorch, an autonomous ReAct agent with a sandboxed code executor, persistent memory and retrieval-augmented generation, image/video perception, a FastAPI streaming backend, and a Next.js chat frontend.
+
+It is designed as both a **working assistant** and a **transparent reference implementation** — every layer, from rotary embeddings to tool dispatch, is readable source code rather than an opaque wrapper.
+
+| Layer | Implementation |
+| :--- | :--- |
+| Neural core | PyTorch decoder-only transformer — RoPE, RMSNorm, SwiGLU, GQA, KV cache |
+| Serving engine | Hugging Face causal LM (SmolLM2-135M-Instruct by default / Mimir checkpoints) |
+| Agent | ReAct loop, typed tool registry, sandboxed Python execution, planner |
+| Memory | Short-term context, SQLite long-term store, NumPy vector index, RAG |
+| API | FastAPI + Server-Sent Events token streaming |
+| Frontend | Next.js 14 · React 18 · Tailwind CSS |
+| Training | AMP, cosine schedule, SFT, Kaggle TPU v5e-8 runner |  
 
 ---
 

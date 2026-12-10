@@ -320,7 +320,6 @@ Mimir's neural core is built on modern large language model architectural princi
 
 ### Mimir Neural Parameter Configurations ([`mimir/model/config.py`](file:///d:/Project/Mimir/mimir/model/config.py))
 
-```
 | Preset | Est. params | d_model | Layers | Heads | KV heads | d_ff | Context | Vocab |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `shakespeare()` | 2.56M | 192 | 4 | 6 | 2 | 512 | 256 | 4,096 |
@@ -334,7 +333,6 @@ Mimir's neural core is built on modern large language model architectural princi
 | `xlarge()` | 3.21B | 3,072 | 28 | 24 | 8 | 8,192 | 8,192 | 128,256 |
 | `ultra()` | 7.50B | 4,096 | 32 | 32 | 8 | 14,336 | 16,384 | 128,256 |
 | `tpu_max()` | 14.62B | 5,120 | 40 | 40 | 8 | 18,432 | 32,768 | 151,936 |
-```
 
 ---
 

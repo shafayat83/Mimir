@@ -321,17 +321,19 @@ Mimir's neural core is built on modern large language model architectural princi
 ### Mimir Neural Parameter Configurations ([`mimir/model/config.py`](file:///d:/Project/Mimir/mimir/model/config.py))
 
 ```
-┌─────────────────┬──────────────┬─────────────┬──────────────┬─────────────┬────────────────┐
-│ Configuration   │ Parameters   │ Hidden Dim  │ Layers / Heads│ Vocab Size  │ Context Window │
-├─────────────────┼──────────────┼─────────────┼──────────────┼─────────────┼────────────────┤
-│ tiny()          │ 2.88 Million │ 128         │ 4 / 4        │ 4,096       │ 256 tokens     │
-│ aligned()       │ 34.6 Million │ 224         │ 4 / 7        │ 4,096       │ 256 tokens     │
-│ production()    │ 134.5 Million│ 576         │ 30 / 9       │ 49,152      │ 8,192 tokens   │
-│ tpu_v5e()       │ 1.56 Billion │ 2,048       │ 24 / 16      │ 49,152      │ 8,192 tokens   │
-│ xlarge()        │ 3.21 Billion │ 3,072       │ 28 / 24      │ 128,256     │ 8,192 tokens   │
-│ ultra()         │ 7.50 Billion │ 4,096       │ 32 / 32      │ 128,256     │ 16,384 tokens  │
-│ tpu_max()       │ 14.62 Billion│ 5,120       │ 40 / 40      │ 151,936     │ 32,768 tokens  │
-└─────────────────┴──────────────┴─────────────┴──────────────┴─────────────┴────────────────┘
+| Preset | Est. params | d_model | Layers | Heads | KV heads | d_ff | Context | Vocab |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `shakespeare()` | 2.56M | 192 | 4 | 6 | 2 | 512 | 256 | 4,096 |
+| `wikipedia()` | 2.16M | 192 | 4 | 6 | 2 | 512 | 128 | 2,048 |
+| `aligned()` | 5.57M | 256 | 6 | 8 | 2 | 768 | 256 | 4,096 |
+| `tiny()` | 11.54M | 256 | 6 | 8 | 2 | 512 | 4,096 | 32,000 |
+| `small()` | 100.1M | 768 | 12 | 12 | 4 | 2,048 | 2,048 | 32,000 |
+| `medium()` | 397.7M | 1,024 | 24 | 16 | 4 | 4,096 | 2,048 | 32,000 |
+| `large()` | 1.15B | 2,048 | 24 | 32 | 8 | 5,632 | 4,096 | 32,000 |
+| `tpu_v5e()` | 1.56B | 2,048 | 24 | 32 | 8 | 8,192 | 8,192 | 49,152 |
+| `xlarge()` | 3.21B | 3,072 | 28 | 24 | 8 | 8,192 | 8,192 | 128,256 |
+| `ultra()` | 7.50B | 4,096 | 32 | 32 | 8 | 14,336 | 16,384 | 128,256 |
+| `tpu_max()` | 14.62B | 5,120 | 40 | 40 | 8 | 18,432 | 32,768 | 151,936 |
 ```
 
 ---

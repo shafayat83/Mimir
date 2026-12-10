@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Model checkpoints and data
+checkpoints/
+data/raw/
+data/processed/
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Logs
+logs/
+wandb/
+runs/
+*.log
+
+# Environment
+.env
+.env.local
+
+# Node.js (web frontend)
+web/node_modules/
+web/.next/
+web/out/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+

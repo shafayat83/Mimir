@@ -1,7 +1,5 @@
 # 🌌 Mimir: Complete Technical Architecture, Internal Systems & Deep Details
 
-# 🧠 Mimir
-
 <p align="center">
   <b>A full-stack AI system built from scratch.</b><br/>
   Custom transformer · autonomous agent · RAG memory · multimodal perception · FastAPI + Next.js
